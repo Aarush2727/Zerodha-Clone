@@ -6,7 +6,7 @@ import Signup from "./Landing Page/Signup/Signup";
 import AboutPage from "./Landing Page/About/AboutPage";
 import ProductPage from "./Landing Page/Products/ProductsPage";
 import PricingPage from "./Landing Page/Pricing/PricingPage";
-import SupportPage from "./Landing Page/Support/SupportPage";
+import SupportPage from "./Landing Page/support/SupportPage";
 
 import NotFound from "./Landing Page/NotFound";
 import Navbar from "./Landing Page/Navbar";
