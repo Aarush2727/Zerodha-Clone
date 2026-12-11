@@ -3,9 +3,9 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import HomePage from "./Landing Page/Home/Homepage";
 import Signup from "./Landing Page/Signup/Signup";
-import AboutPage from "./Landing Page/About/AboutPage";
+import AboutPage from "./Landing Page/about/AboutPage";
 import ProductPage from "./Landing Page/Products/ProductsPage";
-import PricingPage from "./Landing Page/Pricing/PricingPage";
+import PricingPage from "./Landing Page/pricing/PricingPage";
 import SupportPage from "./Landing Page/support/SupportPage";
 
 import NotFound from "./Landing Page/NotFound";
