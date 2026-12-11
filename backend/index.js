@@ -62,7 +62,7 @@ const startServer = async () => {
     console.log("Database connected successfully!");
 
     app.listen(PORT, () => {
-      console.log(`Server running on port ${PORT}`);
+      console.log(`App started on port ${PORT}!`);
     });
   } catch (error) {
     console.error("Server startup failed:", error.message);
